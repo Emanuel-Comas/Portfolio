@@ -17,28 +17,76 @@
 
     <!-- Nav de la pagina. -->
     <nav class="wired-nav">
+
         <ul>
-            <li><a href="#Home">Home</a></li>
-            <li><a href="#Skills">Skills</a></li>
-            <li><a href="#Projects">Projects</a></li>
-            <li><a href="#Contact">Contact</a></li>
+            <li>
+                <a href="#Home" data-i18n="nav.home">Home</a>
+            </li>
+
+            <li>
+                <a href="#Skills" data-i18n="nav.skills">Skills</a>
+            </li>
+
+            <li>
+                <a href="#Projects" data-i18n="nav.projects">Projects</a>
+            </li>
+
+            <li>
+                <a href="#Contact" data-i18n="nav.contact">Contact</a>
+            </li>
+
+            <li class="language-nav-item">
+                <div class="language-selector" data-language-selector>
+
+                    <button type="button" class="language-button" data-language-button aria-label="Select language">
+                        EN ▾
+                    </button>
+
+                    <div class="language-options" data-language-options>
+
+                        <button type="button" data-language-option="es">
+                            ES
+                        </button>
+
+                        <button type="button" data-language-option="en">
+                            EN
+                        </button>
+
+                        <button type="button" data-language-option="ja">
+                            日本語
+                        </button>
+
+                    </div>
+
+                </div>
+            </li>
         </ul>
+
     </nav>
 
     <!-- Sección home. -->
     <section class="main text-center" id="Home">
+
         <h1 id="glitch-name">Emanuel Comas</h1>
-        <h2>Python Developer</h2>
-        <p id="main_text">
-            Python developer, web development, with interests in AI, machine learning, cybersecurity, and among other
-            things.
+
+        <h2 data-i18n="home.role">
+            Python Developer
+        </h2>
+
+        <p id="main_text" data-i18n="home.description">
+            Python developer, web development, with interests in AI, machine learning,
+            cybersecurity, and among other things.
         </p>
+
     </section>
 
     <!-- Sección skills -->
     <section class="Skills" id="Skills">
         <div class="container text-center text-info font-monospace">
-            <h1 id="Tittle-skills" class="fw-semibold">Skills</h1>
+            <h1 id="Tittle-skills" class="fw-semibold" data-i18n="skills.title">
+                Skills
+            </h1>
+
             <div class="row justify-content-center g-3">
                 <div class="col-4 col-sm-3 col-md-2 d-flex justify-content-center">
                     <img id="Python" src="https://img.icons8.com/?size=512&id=13441&format=png" alt="Python"
@@ -80,8 +128,7 @@
                         alt="Kali-linux" title="Kali-linux" class="skill-icon mx-auto d-block">
                 </div>
                 <div class="col-4 col-sm-3 col-md-2 d-flex justify-content-center">
-                    <img id="docker"
-                        src="https://www.applivery.com/wp-content/uploads/2024/07/Docker-Desktop.png"
+                    <img id="docker" src="https://www.applivery.com/wp-content/uploads/2024/07/Docker-Desktop.png"
                         alt="docker" title="docker" class="skill-icon mx-auto d-block">
                 </div>
                 <div class="col-4 col-sm-3 col-md-2 d-flex justify-content-center">
@@ -106,7 +153,10 @@
         </div>
 
         <!-- Projects list. -->
-        <h2 class="mb-4 text-center">🌐 Projects</h2>
+        <h2 class="mb-4 text-center" data-i18n="projects.title">
+            🌐 Projects
+        </h2>
+
         <div id="projectsList" class="projects-container d-none" style="max-height: 80vh; overflow-y: auto;">
 
             <div class="card bg-transparent border border-info mb-3 p-3 project-card" style="cursor:pointer;">
@@ -114,7 +164,10 @@
                     <a href="https://github.com/Emanuel-Comas/Lain_Discord" target="_blank">Lain Discord</a>
                 </h4>
                 <!-- Descripción del proyecto. -->
-                <p class="project-description text-center">Bot de Lain creado para discord, hecho con Python, dotenv y psutil.</p>
+                <p class="project-description text-center" data-i18n="projects.lainDiscord">
+                    Bot de Lain creado para discord, hecho con Python, dotenv y psutil.
+                </p>
+
             </div>
 
             <div class="card bg-transparent border border-info mb-3 p-3 project-card" style="cursor:pointer;">
@@ -122,7 +175,10 @@
                     <a href="https://github.com/Emanuel-Comas/Currency_service" target="_blank">Currency service</a>
                 </h4>
                 <!-- Descripción del proyecto. -->
-                <p class="project-description text-center">Microservicio simple hecho en 'Python' y 'Flask', que convierte montos entre monedas diferentes.</p>
+                <p class="project-description text-center" data-i18n="projects.currencyService">
+                    Microservicio simple hecho en Python y Flask, que convierte montos entre monedas diferentes.
+                </p>
+
             </div>
 
             <div class="card bg-transparent border border-info mb-3 p-3 project-card" style="cursor:pointer;">
@@ -131,7 +187,10 @@
                         Json</a>
                 </h4>
                 <!-- Descripción del proyecto. -->
-                <p class="project-description text-center">Script para eliminar archvos JSON.</p>
+                <p class="project-description text-center" data-i18n="projects.deleteJson">
+                    Script para eliminar archvos JSON.
+                </p>
+
             </div>
 
             <div class="card bg-transparent border border-info mb-3 p-3 project-card" style="cursor:pointer;">
@@ -139,7 +198,10 @@
                     <a href="https://github.com/Emanuel-Comas/BorazuwarahCTF" target="_blank">Borazuwarah CTF</a>
                 </h4>
                 <!-- Descripción del proyecto. -->
-                <p class="project-description text-center">Documentación sobre ataque CTF en un laboratorio.</p>
+                <p class="project-description text-center" data-i18n="projects.borazuwarah">
+                    Documentación sobre ataque CTF en un laboratorio.
+                </p>
+
             </div>
 
             <div class="card bg-transparent border border-info mb-3 p-3 project-card" style="cursor:pointer;">
@@ -148,7 +210,10 @@
                         Scrapping</a>
                 </h4>
                 <!-- Descripción del proyecto. -->
-                <p class="project-description text-center">Script para extraer información de sitio web.</p>
+                <p class="project-description text-center" data-i18n="projects.wikipediaScrapping">
+                    Script para extraer información de un sitio web.
+                </p>
+
             </div>
 
             <div class="card bg-transparent border border-info mb-3 p-3 project-card" style="cursor:pointer;">
@@ -156,7 +221,10 @@
                     <a href="https://github.com/Emanuel-Comas/loginApp" target="_blank">Login App</a>
                 </h4>
                 <!-- Descripción del proyecto. -->
-                <p class="project-description text-center">App login hecho con Tkinter</p>
+                <p class="project-description text-center" data-i18n="projects.loginApp">
+                    App login hecho con Tkinter
+                </p>
+
             </div>
 
             <div class="card bg-transparent border border-info mb-3 p-3 project-card" style="cursor:pointer;">
@@ -164,7 +232,10 @@
                     <a href="https://github.com/Emanuel-Comas/Api_de_noticias" target="_blank">API de noticias</a>
                 </h4>
                 <!-- Descripción del proyecto. -->
-                <p class="project-description text-center">Api de noticias, extrae y muestra noticias del dia actual</p>
+                <p class="project-description text-center" data-i18n="projects.newsApi">
+                    Api de noticias, extrae y muestra noticias del dia actual
+                </p>
+
             </div>
 
             <div class="card bg-transparent border border-info mb-3 p-3 project-card" style="cursor:pointer;">
@@ -173,8 +244,10 @@
                         monitoreo</a>
                 </h4>
                 <!-- Descripción del proyecto. -->
-                <p class="project-description text-center">Script qie vigila un directorio, al haber algún cambio lo
-                    informa</p>
+                <p class="project-description text-center" data-i18n="projects.directoryMonitor">
+                    Script que vigila un directorio, al haber algún cambio lo informa
+                </p>
+
             </div>
 
             <div class="card bg-transparent border border-info mb-3 p-3 project-card" style="cursor:pointer;">
@@ -182,7 +255,10 @@
                     <a href="https://github.com/Emanuel-Comas/Portscanner" target="_blank">Portscanner</a>
                 </h4>
                 <!-- Descripción del proyecto. -->
-                <p class="project-description text-center">Escaner de puertos activos, al encontrar alguno lo cierra</p>
+                <p class="project-description text-center" data-i18n="projects.portscanner">
+                    Escaner de puertos activos, al encontrar alguno lo cierra
+                </p>
+
             </div>
 
             <div class="card bg-transparent border border-info mb-3 p-3 project-card" style="cursor:pointer;">
@@ -190,7 +266,10 @@
                     <a href="https://github.com/Emanuel-Comas/Maquina_vulnerable" target="_blank">Vulnerable machine</a>
                 </h4>
                 <!-- Descripción del proyecto. -->
-                <p class="project-description text-center">Documentación de ataque a una maquina vulnerable.</p>
+                <p class="project-description text-center" data-i18n="projects.vulnerableMachine">
+                    Documentación de ataque a una maquina vulnerable.
+                </p>
+
             </div>
 
             <div class="card bg-transparent border border-info mb-3 p-3 project-card" style="cursor:pointer;">
@@ -199,7 +278,10 @@
                         files</a>
                 </h4>
                 <!-- Descripción del proyecto. -->
-                <p class="project-description text-center">Script para copiar archivos de videos de varios formatos.</p>
+                <p class="project-description text-center" data-i18n="projects.copyVideoFiles">
+                    Script para copiar archivos de videos de varios formatos.
+                </p>
+
             </div>
 
             <div class="card bg-transparent border border-info mb-3 p-3 project-card" style="cursor:pointer;">
@@ -207,8 +289,10 @@
                     <a href="https://github.com/Emanuel-Comas/Generador_de_mapa" target="_blank">Generador de mapa</a>
                 </h4>
                 <!-- Descripción del proyecto. -->
-                <p class="project-description text-center">Genera un mapa según latitud y longitud pasadas por el
-                    usuario</p>
+                <p class="project-description text-center" data-i18n="projects.mapGenerator">
+                    Genera un mapa según latitud y longitud pasadas por el usuario
+                </p>
+
             </div>
 
             <div class="card bg-transparent border border-info mb-3 p-3 project-card" style="cursor:pointer;">
@@ -216,7 +300,10 @@
                     <a href="https://github.com/Emanuel-Comas/Analista_CyberSOC_1" target="_blank">Formación SOC 1</a>
                 </h4>
                 <!-- Descripción del proyecto. -->
-                <p class="project-description text-center">Documentación sobre mi formación en SOC 1.</p>
+                <p class="project-description text-center" data-i18n="projects.socTraining">
+                    Documentación sobre mi formación en SOC 1.
+                </p>
+
             </div>
 
         </div>
@@ -225,21 +312,45 @@
 
     <!-- Sección contact. -->
     <section class="center-wrap" id="Contact">
+
         <div class="container text-center mb-4">
-            <h1 class="Title-contact display-5 fw-bold text-info">Contact</h1>
+            <h1 class="Title-contact display-5 fw-bold text-info" data-i18n="contact.title">
+                Contact
+            </h1>
         </div>
 
         <div class="card-lain">
 
             <div class="d-flex align-items-center justify-content-between mb-2">
+
                 <div>
-                    <div class="glitch" data-text="ENCRYPTED">ENCRYPTED</div>
-                    <h5 class="mt-2 mb-0" style="color:var(--neon)">Contact information</h5>
-                    <div class="lead-muted small">Access protected / Wired</div>
+
+                    <div class="glitch" data-text="ENCRYPTED" data-i18n="contact.encrypted">
+                        ENCRYPTED
+                    </div>
+
+                    <h5 class="mt-2 mb-0" style="color:var(--neon)" data-i18n="contact.information">
+                        Contact information
+                    </h5>
+
+                    <div class="lead-muted small" data-i18n="contact.protected">
+                        Access protected / Wired
+                    </div>
+
                 </div>
+
                 <div class="text-end">
-                    <small class="lead-muted">Estado: <span id="smallState">Offline</span></small>
+
+                    <small class="lead-muted">
+                        <span data-i18n="contact.status">Status</span>:
+
+                        <span id="smallState" data-i18n="contact.offline">
+                            Offline
+                        </span>
+                    </small>
+
                 </div>
+
             </div>
 
             <hr style="border-color: rgba(102,224,255,0.04)">
@@ -247,48 +358,76 @@
             <div class="row g-3">
 
                 <div class="col-md-7">
-                    <!-- Mi correo. -->
+
                     <div class="email p-3"
                         style="background:linear-gradient(180deg, rgba(255,255,255,0.01), rgba(255,255,255,0.005));border-radius:8px;border:1px solid rgba(255,255,255,0.02)">
-                        <p class="mb-1"><strong>Email:</strong> <span class="lead-muted">emanuelcomas96@gmail.com</span>
+
+                        <p class="mb-1">
+                            <strong>Email:</strong>
+
+                            <span class="lead-muted">
+                                emanuelcomas96@gmail.com
+                            </span>
                         </p>
+
                     </div>
+
                 </div>
 
                 <div class="col-md-5 d-flex flex-column justify-content-between">
-                    <!-- Boton que desaparece cuando se clickea. -->
+
                     <div>
+
                         <div id="btnWrapper" class="d-grid mb-2">
+
                             <button id="decryptBtn" class="btn btn-outline-success btn-lg" type="button"
-                                aria-live="polite">
+                                aria-live="polite" data-i18n="contact.decryptButton">
                                 🔐 Desencriptar enlaces
                             </button>
+
                         </div>
 
-                        <div class="status-line" id="statusLine">Esperando acción...</div>
+                        <div class="status-line" id="statusLine" data-i18n="contact.waiting">
+                            Esperando acción...
+                        </div>
+
                     </div>
 
                     <div class="mt-2">
+
                         <div id="linksArea" class="protected-links visually-hidden">
-                            <!-- URLs -->
+
                             <a id="linkedinLink" href="https://www.linkedin.com/in/emanuel-comas-402923217/"
-                                target="_blank" rel="noopener">LinkedIn — /emanuel-comas</a>
-                            <a id="githubLink" href="https://github.com/Emanuel-Comas" target="_blank"
-                                rel="noopener">GitHub — /Emanuel-Comas</a>
+                                target="_blank" rel="noopener" data-i18n="contact.linkedin">
+                                LinkedIn — /emanuel-comas
+                            </a>
+
+                            <a id="githubLink" href="https://github.com/Emanuel-Comas" target="_blank" rel="noopener"
+                                data-i18n="contact.github">
+                                GitHub — /Emanuel-Comas
+                            </a>
+
                             <a id="cvLink"
                                 href="https://drive.google.com/file/d/1cjWMyc_UJyb8s5-na9HeTZKH00Bq2YM7/view?usp=sharing"
-                                target="_blank" rel="noopener" download="Emanuel Comas">CV — /Emanuel-Comas</a>
+                                target="_blank" rel="noopener" download="Emanuel Comas" data-i18n="contact.cv">
+                                CV — /Emanuel-Comas
+                            </a>
+
                         </div>
+
                     </div>
 
                 </div>
 
             </div>
+
         </div>
 
     </section>
 
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+    <script src="js/i18n.js"></script>
     <script src="js/script.js"></script>
 </body>
 

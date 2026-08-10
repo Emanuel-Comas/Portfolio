@@ -1,0 +1,88 @@
+{
+    "language": {
+        "name": "日本語",
+        "selector": "言語"
+    },
+
+    "intro": {
+        "title": "ノードへアクセス中: [Emanuel.Comas]",
+        "quote": "「こんにちは。Wiredの保護されたレイヤーへようこそ。」",
+        "welcome": "私のポートフォリオへようこそ。",
+        "description": "私のプロジェクトをご覧いただき、私が作れるものを探してみてください。",
+        "button": "ポートフォリオへアクセス"
+    },
+
+    "nav": {
+        "home": "ホーム",
+        "skills": "スキル",
+        "projects": "プロジェクト",
+        "contact": "連絡先"
+    },
+
+    "home": {
+        "role": "Python開発者",
+        "description": "PythonとWeb開発を中心に、AI、機械学習、サイバーセキュリティなどに興味があります。"
+    },
+
+    "skills": {
+        "title": "スキル"
+    },
+
+    "projects": {
+        "title": "🌐 プロジェクト",
+
+        "lainDiscord": "Python、dotenv、psutilで作成したDiscord用Lain Botです。",
+
+        "currencyService": "PythonとFlaskで作成したシンプルなマイクロサービスです。異なる通貨間で金額を変換します。",
+
+        "deleteJson": "JSONファイルを削除するスクリプトです。",
+
+        "borazuwarah": "ラボ環境でのCTF攻撃に関するドキュメントです。",
+
+        "wikipediaScrapping": "Webサイトから情報を抽出するスクリプトです。",
+
+        "loginApp": "Tkinterで作成したログインアプリです。",
+
+        "newsApi": "当日のニュースを取得して表示するニュースAPIです。",
+
+        "directoryMonitor": "ディレクトリを監視し、変更を検出すると通知するスクリプトです。",
+
+        "portscanner": "アクティブなポートをスキャンし、検出したポートを閉じるスクリプトです。",
+
+        "vulnerableMachine": "脆弱なマシンへの攻撃に関するドキュメントです。",
+
+        "copyVideoFiles": "さまざまな形式の動画ファイルをコピーするスクリプトです。",
+
+        "mapGenerator": "ユーザーが指定した緯度と経度から地図を生成します。",
+
+        "socTraining": "SOC 1のトレーニングに関するドキュメントです。"
+    },
+
+    "decryption": {
+        "finalMessage": "decrypting...\n\n> データノードへアクセス中...\n> インターフェースを初期化中...\n\n[PROJECTS PROTECTED BY LAIN]"
+    },
+
+    "contact": {
+        "title": "連絡先",
+        "encrypted": "暗号化済み",
+        "information": "連絡先情報",
+        "protected": "保護されたアクセス / Wired",
+        "status": "ステータス",
+        "offline": "オフライン",
+        "decryptButton": "🔐 リンクを復号",
+        "waiting": "アクションを待機中...",
+
+        "connecting": "接続中...",
+        "establishing": "安全な通信チャネルを確立中...",
+        "deciphering": "Wiredを復号中",
+        "partialDecryption": "部分的に復号済み",
+        "verifying": "整合性を確認中...",
+        "processing": "キーを処理中",
+        "reassembling": "メタデータを再構築中...",
+        "accessGranted": "アクセスが許可されました",
+        "retrieved": "リンクの取得に成功しました。",
+        "linkedin": "LinkedIn — /emanuel-comas",
+        "github": "GitHub — /Emanuel-Comas",
+        "cv": "履歴書 — /Emanuel-Comas"
+    }
+}

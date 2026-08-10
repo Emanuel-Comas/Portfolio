@@ -1,25 +1,69 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
-    <meta name="google-site-verification" content="ZUiQ5gyiiRXp06EHQv2WcQFNc-bveknHlu6UBqOa9Rg" />
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Inicio</title>
+    <title>Portfolio</title>
     <link rel="stylesheet" href="styles/lain.css">
+    <link href="https://fonts.googleapis.com/css2?family=Share+Tech+Mono&display=swap"
+        rel="stylesheet">
 </head>
+
 <body>
 
-    <!-- Lain intro. -->
+    <!-- Language selector -->
+    <div class="language-selector intro-language" data-language-selector>
+        <button
+            type="button"
+            class="language-button"
+            data-language-button
+            aria-label="Select language">
+            EN ▾
+        </button>
+
+        <div class="language-options" data-language-options>
+            <button type="button" data-language-option="es">ES</button>
+            <button type="button" data-language-option="en">EN</button>
+            <button type="button" data-language-option="ja">日本語</button>
+        </div>
+    </div>
+
+    <!-- Lain intro -->
     <section class="intro">
+
         <img src="./images/Lain.gif" alt="Lain" draggable="false">
-        <h1>ACCESSING NODE: [Emanuel.Comas]</h1>        
-        <p> 
-            <em> "Hello. You have reached a secured layer of the Wired."</em><br>
-            Welcome to my personal portfolio.<br>
-            Explore my projects and see what I can create.
+
+        <h1 data-i18n="intro.title">
+            ACCESSING NODE: [Emanuel.Comas]
+        </h1>
+
+        <p>
+            <em data-i18n="intro.quote">
+                "Hello. You have reached a secured layer of the Wired."
+            </em>
+
+            <br>
+
+            <span data-i18n="intro.welcome">
+                Welcome to my personal portfolio.
+            </span>
+
+            <br>
+
+            <span data-i18n="intro.description">
+                Explore my projects and see what I can create.
+            </span>
         </p>
-        <a href="portfolio.html">Access Portfolio</a>
+
+        <a href="portfolio.html" data-i18n="intro.button">
+            Access Portfolio
+        </a>
+
     </section>
-    
+
+    <script src="js/i18n.js"></script>
+
 </body>
+
 </html>

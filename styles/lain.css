@@ -32,3 +32,85 @@ a:hover{
     background: #00ffcc;
     color: black;
 }
+
+
+/* ================================
+   LANGUAGE SELECTOR
+   ================================ */
+
+.language-selector {
+    position: fixed;
+    top: 20px;
+    right: 25px;
+    z-index: 10000;
+    font-family: 'Share Tech Mono', monospace;
+}
+
+.language-button {
+    background: rgba(0, 0, 0, 0.8);
+    color: #00ffcc;
+    border: 1px solid #00ffcc;
+    padding: 7px 12px;
+    font-family: inherit;
+    font-size: 0.9rem;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.language-button:hover {
+    background: #00ffcc;
+    color: #000;
+    box-shadow: 0 0 12px rgba(0, 255, 204, 0.5);
+}
+
+.language-options {
+    position: absolute;
+    top: calc(100% + 6px);
+    right: 0;
+
+    display: none;
+    min-width: 90px;
+
+    background: rgba(0, 0, 0, 0.95);
+    border: 1px solid #00ffcc;
+}
+
+.language-options-open {
+    display: block;
+}
+
+.language-options button {
+    display: block;
+    width: 100%;
+
+    margin: 0;
+    padding: 7px 10px;
+
+    background: transparent;
+    color: #00ffcc;
+    border: 0;
+
+    font-family: inherit;
+    font-size: 0.85rem;
+
+    cursor: pointer;
+    text-align: left;
+}
+
+.language-options button:hover,
+.language-options button.active-language {
+    background: #00ffcc;
+    color: #000;
+}
+
+@media (max-width: 576px) {
+    .language-selector {
+        top: 12px;
+        right: 12px;
+    }
+
+    .language-button {
+        font-size: 0.8rem;
+        padding: 6px 9px;
+    }
+}
