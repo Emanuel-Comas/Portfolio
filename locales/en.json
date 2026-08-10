@@ -1,0 +1,88 @@
+{
+    "language": {
+        "name": "EN",
+        "selector": "Language"
+    },
+
+    "intro": {
+        "title": "ACCESSING NODE: [Emanuel.Comas]",
+        "quote": "\"Hello. You have reached a secured layer of the Wired.\"",
+        "welcome": "Welcome to my personal portfolio.",
+        "description": "Explore my projects and see what I can create.",
+        "button": "Access Portfolio"
+    },
+
+    "nav": {
+        "home": "Home",
+        "skills": "Skills",
+        "projects": "Projects",
+        "contact": "Contact"
+    },
+
+    "home": {
+        "role": "Python Developer",
+        "description": "Python developer, web development, with interests in AI, machine learning, cybersecurity, and among other things."
+    },
+
+    "skills": {
+        "title": "Skills"
+    },
+
+    "projects": {
+        "title": "🌐 Projects",
+
+        "lainDiscord": "Lain bot created for Discord, built with Python, dotenv and psutil.",
+
+        "currencyService": "Simple microservice built with Python and Flask that converts amounts between different currencies.",
+
+        "deleteJson": "Script for deleting JSON files.",
+
+        "borazuwarah": "Documentation about a CTF attack in a laboratory.",
+
+        "wikipediaScrapping": "Script for extracting information from a website.",
+
+        "loginApp": "Login application built with Tkinter.",
+
+        "newsApi": "News API that extracts and displays the current day's news.",
+
+        "directoryMonitor": "Script that monitors a directory and reports when a change is detected.",
+
+        "portscanner": "Active port scanner that closes ports when one is detected.",
+
+        "vulnerableMachine": "Documentation of an attack against a vulnerable machine.",
+
+        "copyVideoFiles": "Script for copying video files in various formats.",
+
+        "mapGenerator": "Generates a map according to the latitude and longitude provided by the user.",
+
+        "socTraining": "Documentation about my SOC 1 training."
+    },
+
+    "decryption": {
+        "finalMessage": "decrypting...\n\n> Accessing data nodes...\n> Interface initializing...\n\n[PROJECTS PROTECTED BY LAIN]"
+    },
+
+    "contact": {
+        "title": "Contact",
+        "encrypted": "ENCRYPTED",
+        "information": "Contact information",
+        "protected": "Access protected / Wired",
+        "status": "Status",
+        "offline": "Offline",
+        "decryptButton": "🔐 Decrypt links",
+        "waiting": "Waiting for action...",
+
+        "connecting": "Connecting...",
+        "establishing": "Establishing secure channel...",
+        "deciphering": "Deciphering wired",
+        "partialDecryption": "Partial decryption",
+        "verifying": "Verifying integrity...",
+        "processing": "Processing keys",
+        "reassembling": "Reassembling metadata...",
+        "accessGranted": "Access granted",
+        "retrieved": "Links successfully retrieved.",
+        "linkedin": "LinkedIn — /emanuel-comas",
+        "github": "GitHub — /Emanuel-Comas",
+        "cv": "CV — /Emanuel-Comas"
+    }
+}
