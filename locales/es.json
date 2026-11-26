@@ -3,84 +3,63 @@
         "name": "ES",
         "selector": "Idioma"
     },
-
     "intro": {
-        "title": "ACCESSING NODE: [Emanuel.Comas]",
-        "quote": "\"Hello. You have reached a secured layer of the Wired.\"",
-        "welcome": "Welcome to my personal portfolio.",
-        "description": "Explore my projects and see what I can create.",
-        "button": "Access Portfolio"
+        "title": "ACCEDIENDO AL NODO: [Emanuel.Comas]",
+        "quote": "\"Hola. Has llegado a una capa protegida de la Wired.\"",
+        "welcome": "Bienvenido a mi portfolio personal.",
+        "description": "Explorá mis proyectos y descubrí lo que puedo crear.",
+        "button": "Acceder al portfolio"
     },
-
     "nav": {
-        "home": "Home",
-        "skills": "Skills",
-        "projects": "Projects",
-        "contact": "Contact"
+        "home": "Inicio",
+        "skills": "Habilidades",
+        "projects": "Proyectos",
+        "contact": "Contacto"
     },
-
     "home": {
-        "role": "Web Developer",
-        "description": "Web developer, Python developer, with interests in AI, machine learning, cybersecurity, and among other things."
+        "role": "Desarrollador Web",
+        "description": "Desarrollador web y Python, interesado en inteligencia artificial, aprendizaje automático, ciberseguridad y otras áreas."
     },
-
     "skills": {
-        "title": "Skills"
+        "title": "Habilidades"
     },
-
     "projects": {
-        "title": "🌐 Projects",
-
-        "lainDiscord": "Bot de Lain creado para Discord, hecho con Python, dotenv y psutil.",
-
-        "currencyService": "Microservicio simple hecho en Python y Flask, que convierte montos entre monedas diferentes.",
-
+        "title": "🌐 Proyectos",
+        "lainDiscord": "Bot de Lain creado para Discord, desarrollado con Python, dotenv y psutil.",
+        "currencyService": "Microservicio desarrollado con Python y Flask que convierte importes entre diferentes monedas.",
         "deleteJson": "Script para eliminar archivos JSON.",
-
-        "borazuwarah": "Documentación sobre ataque CTF en un laboratorio.",
-
+        "borazuwarah": "Documentación sobre un ataque CTF realizado en un laboratorio.",
         "wikipediaScrapping": "Script para extraer información de un sitio web.",
-
-        "loginApp": "App de login hecha con Tkinter.",
-
-        "newsApi": "API de noticias que extrae y muestra noticias del día actual.",
-
-        "directoryMonitor": "Script que vigila un directorio y, al detectar algún cambio, lo informa.",
-
-        "portscanner": "Escáner de puertos activos que, al encontrar alguno, lo cierra.",
-
-        "vulnerableMachine": "Documentación de ataque a una máquina vulnerable.",
-
-        "copyVideoFiles": "Script para copiar archivos de vídeo de varios formatos.",
-
-        "mapGenerator": "Genera un mapa según la latitud y longitud proporcionadas por el usuario.",
-
-        "socTraining": "Documentación sobre mi formación en SOC 1."
+        "loginApp": "Aplicación de inicio de sesión desarrollada con Tkinter.",
+        "newsApi": "API de noticias que extrae y muestra las noticias del día.",
+        "directoryMonitor": "Script que supervisa un directorio y notifica cualquier cambio detectado.",
+        "portscanner": "Escáner de puertos que identifica puertos activos y los cierra.",
+        "vulnerableMachine": "Documentación sobre el análisis y ataque de una máquina vulnerable.",
+        "copyVideoFiles": "Script para copiar archivos de vídeo de diferentes formatos.",
+        "mapGenerator": "Genera un mapa a partir de la latitud y longitud proporcionadas por el usuario.",
+        "socTraining": "Documentación sobre mi formación en un SOC de nivel 1."
     },
-
     "decryption": {
-        "finalMessage": "decrypting...\n\n> Accessing data nodes...\n> Interface initializing...\n\n[PROJECTS PROTECTED BY LAIN]"
+        "finalMessage": "descifrando...\n\n> Accediendo a los nodos de datos...\n> Inicializando interfaz...\n\n[PROYECTOS PROTEGIDOS POR LAIN]"
     },
-
     "contact": {
-        "title": "Contact",
-        "encrypted": "ENCRYPTED",
-        "information": "Contact information",
-        "protected": "Access protected / Wired",
-        "status": "Status",
-        "offline": "Offline",
+        "title": "Contacto",
+        "encrypted": "CIFRADO",
+        "information": "Información de contacto",
+        "protected": "Acceso protegido / Wired",
+        "status": "Estado",
+        "offline": "Desconectado",
         "decryptButton": "🔐 Desencriptar enlaces",
         "waiting": "Esperando acción...",
-
-        "connecting": "Connecting...",
-        "establishing": "Establishing secure channel...",
-        "deciphering": "Deciphering wired",
-        "partialDecryption": "Partial decryption",
-        "verifying": "Verifying integrity...",
-        "processing": "Processing keys",
-        "reassembling": "Reassembling metadata...",
-        "accessGranted": "Access granted",
-        "retrieved": "Links successfully retrieved.",
+        "connecting": "Conectando...",
+        "establishing": "Estableciendo canal seguro...",
+        "deciphering": "Descifrando la Wired",
+        "partialDecryption": "Descifrado parcial",
+        "verifying": "Verificando integridad...",
+        "processing": "Procesando claves...",
+        "reassembling": "Reconstruyendo metadatos...",
+        "accessGranted": "Acceso concedido",
+        "retrieved": "Enlaces recuperados correctamente.",
         "linkedin": "LinkedIn — /emanuel-comas",
         "github": "GitHub — /Emanuel-Comas",
         "cv": "CV — /Emanuel-Comas"
